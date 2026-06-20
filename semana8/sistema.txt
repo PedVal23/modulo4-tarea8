@@ -1,0 +1,10 @@
+1. los comandos ejecutados:
+uname -a: refleja los datos del sistema operativo y especiicaciones de mi equipo.
+
+whoami: refleja elnombre mi equipo. desktop-h20g2tg\pedro valencia
+
+2. Importancia de conocer la informacion del sistema: 
+Administrar un servidor sin conocer la información del sistema es como 
+intentar pilotar un avión a ciegas; 
+necesitas los indicadores técnicos para saber si el entorno es seguro, 
+estable y eficiente.

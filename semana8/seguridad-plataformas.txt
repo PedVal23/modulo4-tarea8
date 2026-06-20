@@ -1,0 +1,14 @@
+1. Cifrado y encriptación de datos sensibles: Utilizar algoritmos de cifrado 
+robustos para proteger la información personal y contraseñas en la base de datos.
+
+2. Control de acceso basado en roles (RBAC): Definir permisos específicos para 
+administradores, moderadores y usuarios para evitar la manipulación no autorizada del sistema.
+
+3. Mecanismos de autenticación seguros: Implementar validación por correo 
+electrónico o tokens para mitigar la creación de perfiles falsos y spam.
+
+4. Gestión segura de variables de entorno: Almacenar credenciales, llaves 
+de APIs y contraseñas de servidores en archivos .env, asegurándose de incluirlos en el .gitignore.
+
+5. Registro y auditoría de logs: Mantener un control histórico de accesos y 
+modificaciones en el servidor para detectar comportamientos inusuales o ataques a tiempo.

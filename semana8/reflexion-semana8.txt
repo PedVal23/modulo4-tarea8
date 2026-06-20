@@ -1,0 +1,15 @@
+La seguridad digital en plataformas comunitarias y de participación 
+ciudadana es fundamental porque garantiza la confianza y la integridad 
+de todo el proceso democrático. Cuando los ciudadanos interactúan en 
+estos entornos, exponen información que debe ser protegida celosamente 
+mediante cifrado para evitar filtraciones o persecuciones. Si un sistema 
+carece de controles técnicos robustos, se vuelve vulnerable a la 
+manipulación de datos, lo que podría alterar resultados de votaciones o 
+auditorías sociales simuladas. Además, la falta de protección ante ataques 
+informáticos deslegitima el esfuerzo colectivo y ahuyenta la participación 
+de la comunidad por temor a fraudes o hackeos. Una infraestructura segura, 
+con variables de entorno protegidas y logs de auditoría claros, previene el 
+sabotaje externo y asegura que la voz comunitaria sea transparente. 
+En última instancia, proteger tecnológicamente estas plataformas no es 
+solo un requerimiento de desarrollo de software, sino un pilar ético indispensable 
+para salvaguardar el tejido social y los mecanismos de control ciudadano en la era digital.
